@@ -1,6 +1,6 @@
 # Mein erstes Repo
 
-Wilkommen! Dies ist ein kleines Übungsrepo, um den Ablauf eines Pull Requests auf GitHub zu lernen.
+Willkommen! Dies ist ein kleines Übungsrepo, um den Ablauf eines Pull Requests auf GitHub zu lernen.
 
 ## Über dieses Projekt
 
